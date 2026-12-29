@@ -1,0 +1,66 @@
+{
+  "course": "build-text-editor",
+  "language": "python",
+  "language_id": 1071,
+  "entrypoint": "main.py",
+  "version": 1,
+  "content_hash": "4918ce5fc4015d96",
+  "lessons": [
+    {
+      "slug": "what-is-editor",
+      "tests_hash": "c07de888ad2b"
+    },
+    {
+      "slug": "gap-buffer",
+      "tests_hash": "b8ee3e7635fa"
+    },
+    {
+      "slug": "piece-table",
+      "tests_hash": "3a4ea7f9c1d2"
+    },
+    {
+      "slug": "rope",
+      "tests_hash": "fac885b04017"
+    },
+    {
+      "slug": "lines",
+      "tests_hash": "1f710e493ad3"
+    },
+    {
+      "slug": "undo-redo",
+      "tests_hash": "191ce2815adc"
+    },
+    {
+      "slug": "cursor-selection",
+      "tests_hash": "7b78e561d816"
+    },
+    {
+      "slug": "rendering",
+      "tests_hash": "40b49ab16b8d"
+    },
+    {
+      "slug": "termios",
+      "tests_hash": "db11c211de5d"
+    },
+    {
+      "slug": "key-input",
+      "tests_hash": "37bc60a062a5"
+    },
+    {
+      "slug": "search-replace",
+      "tests_hash": "5bc91112fa38"
+    },
+    {
+      "slug": "modern-editors",
+      "tests_hash": "a6b82536c197"
+    },
+    {
+      "slug": "file-io-dirty",
+      "tests_hash": "d30cebd8e1a8"
+    },
+    {
+      "slug": "viewport",
+      "tests_hash": "01a0daf32a94"
+    }
+  ]
+}
