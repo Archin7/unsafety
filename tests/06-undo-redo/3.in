@@ -1,4 +1,0 @@
-INIT hello
-INSERT 5  world
-UNDO
-TEXT

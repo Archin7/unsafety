@@ -1,66 +1,74 @@
 {
-  "course": "build-text-editor",
+  "course": "build-shell",
   "language": "python",
   "language_id": 1071,
   "entrypoint": "main.py",
   "version": 1,
-  "content_hash": "4918ce5fc4015d96",
+  "content_hash": "bf8ffcd7439e013a",
   "lessons": [
     {
-      "slug": "what-is-editor",
-      "tests_hash": "c07de888ad2b"
+      "slug": "tokenize",
+      "tests_hash": "b4631be18bfb"
     },
     {
-      "slug": "gap-buffer",
-      "tests_hash": "b8ee3e7635fa"
+      "slug": "pipelines",
+      "tests_hash": "9d557fb1217d"
     },
     {
-      "slug": "piece-table",
-      "tests_hash": "3a4ea7f9c1d2"
+      "slug": "redirects",
+      "tests_hash": "c9587db0ee9b"
     },
     {
-      "slug": "rope",
-      "tests_hash": "fac885b04017"
+      "slug": "heredocs",
+      "tests_hash": "fd71907882e7"
     },
     {
-      "slug": "lines",
-      "tests_hash": "1f710e493ad3"
+      "slug": "builtin-cd",
+      "tests_hash": "880c11a60d72"
     },
     {
-      "slug": "undo-redo",
-      "tests_hash": "191ce2815adc"
+      "slug": "vars-expand",
+      "tests_hash": "74187fd41890"
     },
     {
-      "slug": "cursor-selection",
-      "tests_hash": "7b78e561d816"
+      "slug": "globbing",
+      "tests_hash": "4b933c9c3222"
     },
     {
-      "slug": "rendering",
-      "tests_hash": "40b49ab16b8d"
+      "slug": "command-substitution",
+      "tests_hash": "3945c1108440"
     },
     {
-      "slug": "termios",
-      "tests_hash": "db11c211de5d"
+      "slug": "fork-exec",
+      "tests_hash": "9abe7df50b99"
     },
     {
-      "slug": "key-input",
-      "tests_hash": "37bc60a062a5"
+      "slug": "exec-pipeline",
+      "tests_hash": "03c80a6daf38"
     },
     {
-      "slug": "search-replace",
-      "tests_hash": "5bc91112fa38"
+      "slug": "exec-redirects",
+      "tests_hash": "e2b2579a2093"
     },
     {
-      "slug": "modern-editors",
-      "tests_hash": "a6b82536c197"
+      "slug": "logical-operators",
+      "tests_hash": "4ff2f349293d"
     },
     {
-      "slug": "file-io-dirty",
-      "tests_hash": "d30cebd8e1a8"
+      "slug": "signals",
+      "tests_hash": "1e72a08b9bd6"
     },
     {
-      "slug": "viewport",
-      "tests_hash": "01a0daf32a94"
+      "slug": "history",
+      "tests_hash": "475881bfcb90"
+    },
+    {
+      "slug": "full-shell",
+      "tests_hash": "74b00c6daea8"
+    },
+    {
+      "slug": "job-control",
+      "tests_hash": "b15c40a770be"
     }
   ]
 }
